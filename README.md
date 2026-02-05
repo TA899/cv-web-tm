@@ -1,18 +1,110 @@
-# React + Vite
+# CV React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de CV/resume personal, **responsive**, construida con **React**, con **soporte multilenguaje** (Español / Inglés) y un **modal de contacto profesional**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Características
 
-## React Compiler
+* **Cambio de idioma (ES/EN)** con persistencia usando `localStorage`.
+* **Header animado** con [Framer Motion](https://www.framer.com/motion/).
+* **Secciones dinámicas** de Skills, Experiencia y Proyectos a partir de un archivo JSON.
+* **Modal de contacto profesional** que incluye:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+  * Copiar email al portapapeles
+  * Enlace al perfil de LinkedIn
+  * Interfaz centrada y moderna
+* **Tema oscuro** con colores consistentes y efectos hover.
+* **Diseño responsive** adaptable a móviles y pantallas grandes.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React 18** – Biblioteca de UI
+* **Framer Motion** – Animaciones
+* **CSS Variables** – Tema oscuro y colores consistentes
+* **LocalStorage** – Persistencia del idioma
+* **Vite / Create React App** – Herramienta de build (dependiendo de tu setup)
+
+---
+
+## 📁 Estructura del proyecto
+
+```
+cv-react/
+├─ src/
+│  ├─ components/
+│  │  ├─ Header.jsx
+│  │  ├─ Skills.jsx
+│  │  ├─ Experience.jsx
+│  │  ├─ Projects.jsx
+│  │  └─ ContactModal.jsx
+│  ├─ data/
+│  │  └─ cv.json
+│  ├─ App.jsx
+│  ├─ main.jsx
+│  └─ index.css
+├─ package.json
+└─ README.md
+```
+
+* `cv.json` contiene toda la información personal, habilidades, experiencia y proyectos.
+* `components/` incluye los componentes React para las secciones y el modal.
+* `App.jsx` maneja el estado del idioma y renderiza el layout principal.
+* `ContactModal.jsx` gestiona la copia del email y el enlace a LinkedIn.
+
+---
+
+## 🚀 Cómo empezar
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/tuusuario/cv-react.git
+cd cv-react
+```
+
+### 2. Instalar dependencias
+
+```bash
+npm install
+```
+
+### 3. Ejecutar la aplicación
+
+```bash
+npm run dev
+```
+
+o si usas Create React App:
+
+```bash
+npm start
+```
+
+Abrí [http://localhost:3000](http://localhost:3000) en tu navegador.
+
+---
+
+## 🎨 Personalización
+
+* **Agregar proyectos, experiencia o habilidades:** Editar `src/data/cv.json`.
+* **Cambiar colores o fuentes:** Modificar las variables CSS en `index.css`.
+* **Agregar más enlaces sociales:** Extender `ContactModal.jsx` con más `<a>`.
+
+---
+
+## 💡 Notas
+
+* La selección de idioma se **mantiene** incluso al recargar la página gracias a `localStorage`.
+* El modal se cierra al hacer click fuera del contenido o en el botón de cerrar.
+* Las animaciones usan Framer Motion para transiciones suaves.
+
+---
+
+## 📌 Licencia
+
+Este proyecto está licenciado bajo **MIT**.
+
+
