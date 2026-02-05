@@ -1,0 +1,177 @@
+{
+  "name": "Tomás Mendoza",
+  "location": "William C. Morris, Hurlingham, Buenos Aires",
+  "email": "tomasmendoza7@gmail.com",
+  "phone": "+54 11 2306-5231",
+  "github": "https://github.com/TA899",
+
+  "i18n": {
+    "es": {
+      "title": "Front-End Developer Junior",
+      "summary": "Front-End Developer Junior con formación en Análisis de Sistemas y experiencia en desarrollo de interfaces web utilizando HTML, CSS y JavaScript. He trabajado en proyectos académicos y personales con React, enfocándome en maquetación responsive, consumo de datos desde JSON y buenas prácticas de desarrollo. Me destaco por el aprendizaje autónomo, la resolución de problemas y el interés constante en mejorar la experiencia de usuario.",
+
+      "sections": {
+        "skills": "Habilidades Técnicas",
+        "experience": "Experiencia",
+        "education": "Educación",
+        "projects": "Proyectos",
+        "languages": "Idiomas"
+      },
+
+      "buttons": {
+        "contact": "Contacto",
+        "viewProject": "Ver proyecto"
+      }
+    },
+
+    "en": {
+      "title": "Junior Front-End Developer",
+      "summary": "Junior Front-End Developer with a background in Systems Analysis and experience building web interfaces using HTML, CSS, and JavaScript. I have worked on academic and personal projects using React, focusing on responsive layouts, JSON-based data consumption, and clean development practices. I stand out for my self-learning ability, problem-solving skills, and continuous interest in improving user experience.",
+
+      "sections": {
+        "skills": "Technical Skills",
+        "experience": "Experience",
+        "education": "Education",
+        "projects": "Projects",
+        "languages": "Languages"
+      },
+
+      "buttons": {
+        "contact": "Contact",
+        "viewProject": "View project"
+      }
+    }
+  },
+
+"skillsLabels": {
+  "es": {
+    "title": "Habilidades Técnicas",
+    "frontend": "Frontend",
+    "layout": "Maquetación & Diseño",
+    "tools": "Herramientas",
+    "other": "Otros conocimientos"
+  },
+  "en": {
+    "title": "Technical Skills",
+    "frontend": "Frontend",
+    "layout": "Layout & Design",
+    "tools": "Tools",
+    "other": "Other Skills"
+  }
+}
+,
+
+  "experience": [
+    {
+      "role": {
+        "es": "Front-End Developer Junior",
+        "en": "Junior Front-End Developer"
+      },
+      "company": {
+        "es": "Proyectos académicos y personales",
+        "en": "Academic and Personal Projects"
+      },
+      "period": "2024 – Present",
+      "tasks": {
+        "es": [
+          "Desarrollo de interfaces web con HTML, CSS y JavaScript",
+          "Creación de aplicaciones Front-End utilizando React",
+          "Implementación de diseño responsive para distintos dispositivos",
+          "Consumo de datos desde archivos JSON simulando APIs",
+          "Uso de Git y GitHub para control de versiones"
+        ],
+        "en": [
+          "Development of web interfaces using HTML, CSS, and JavaScript",
+          "Creation of Front-End applications using React",
+          "Implementation of responsive layouts for multiple devices",
+          "Data consumption from JSON files simulating APIs",
+          "Use of Git and GitHub for version control"
+        ]
+      }
+    }
+  ],
+
+  "education": [
+    {
+      "degree": {
+        "es": "Analista de Sistemas",
+        "en": "Systems Analyst"
+      },
+      "institution": "Instituto Raúl Scalabrini Ortíz",
+      "period": "2021 – 2024"
+    }
+  ],
+
+  "courses": [
+    {
+      "name": "Diplomatura en Programación Web Front-End",
+      "institution": "UNTREF"
+    },
+    {
+      "name": "Postman API Fundamentals Student Expert",
+      "institution": "Postman"
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "CV Web con React",
+      "description": {
+        "es": "Currículum web desarrollado con React, consumiendo información desde un archivo JSON y aplicando diseño responsive.",
+        "en": "Web-based resume built with React, consuming data from a JSON file and applying responsive design."
+      },
+      "technologies": ["React", "JavaScript", "CSS"],
+      "github": "https://github.com/TA899"
+    },
+    {
+      "name": "Music Player",
+      "description": {
+        "es": "Aplicación web desarrollada con React para reproducción de música con manejo de estados y componentes.",
+        "en": "Web application built with React for music playback, handling state and reusable components."
+      },
+      "technologies": ["React", "JavaScript", "CSS"],
+      "github": "https://ta899.github.io/reproductor-de-musica/"
+    },
+    {
+      "name": "Trailerflix",
+      "description": {
+        "es": "Buscador de películas y series desarrollado como trabajo integrador Front-End.",
+        "en": "Movie and TV show search application developed as a Front-End academic project."
+      },
+      "technologies": ["HTML", "CSS"],
+      "github": "https://trabajo-integrador-aplicaci-n-de-streaming-con-react-3m1f18m05.vercel.app"
+    },
+    {
+      "name": "ML Store",
+      "description": {
+        "es": "Aplicación Front-End tipo e-commerce con buscador, filtros y persistencia de datos.",
+        "en": "Front-End e-commerce style application with search, filters, and data persistence."
+      },
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "github": "https://proyectointegradorjstiendamercadoli.vercel.app"
+    }
+  ],
+
+  "languages": [
+    {
+      "language": {
+        "es": "Español",
+        "en": "Spanish"
+      },
+      "level": {
+        "es": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "language": {
+        "es": "Inglés",
+        "en": "English"
+      },
+      "level": {
+        "es": "Intermedio Avanzado",
+        "en": "Upper-Intermediate"
+      }
+    }
+  ]
+}
